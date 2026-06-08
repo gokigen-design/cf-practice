@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>練習用サイト｜Cloudflareデプロイ練習</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Hiragino Sans', 'Yu Gothic', sans-serif;
+      background: linear-gradient(135deg, #FFF9F5, #E0F7FA);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      line-height: 1.8;
+    }
+    .card {
+      background: #fff;
+      border-radius: 20px;
+      padding: 48px 40px;
+      max-width: 440px;
+      width: 88%;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.08);
+      text-align: center;
+    }
+    .badge {
+      display: inline-block;
+      background: linear-gradient(135deg, #f6821f, #f9a641);
+      color: #fff;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 6px 18px;
+      border-radius: 20px;
+      letter-spacing: 0.08em;
+    }
+    h1 {
+      font-size: 22px;
+      color: #1d2735;
+      margin: 20px 0 12px;
+    }
+    p {
+      font-size: 15px;
+      color: #6b7280;
+      margin: 0 0 8px;
+    }
+    .note {
+      margin-top: 24px;
+      background: #FFF9F5;
+      border: 1px solid #FDD9B5;
+      border-radius: 12px;
+      padding: 16px 18px;
+      font-size: 13px;
+      color: #92400E;
+      text-align: left;
+    }
+    svg { display: block; margin: 0 auto 4px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <span class="badge">PRACTICE</span>
+    <h1>これは練習用サイトです</h1>
+    <p>Cloudflareの「Workers → Pages 直し方」を</p>
+    <p>体験するための、捨てて良いダミーサイトです。</p>
+    <div class="note">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#f6821f" stroke-width="2"><path d="M9 18h6M10 22h4M12 2a7 7 0 00-4 12.7V17h8v-2.3A7 7 0 0012 2z"/></svg>
+      このページが表示されていれば公開は成功しています。練習が終わったら、このサイト（WorkerとPages、GitHubのcf-practiceリポジトリ）は削除してOKです。
+    </div>
+  </div>
+</body>
+</html>
